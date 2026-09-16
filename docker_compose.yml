@@ -1,0 +1,11 @@
+services:
+  backend:
+    build: .
+    container_name: telegram_bot_software
+    ports:
+      - "5000:5000"
+    env_file:
+      - telegram_bot/.env
+    environment:
+      - DEBUG=${DEBUG:-true}
+    restart: unless-stopped
