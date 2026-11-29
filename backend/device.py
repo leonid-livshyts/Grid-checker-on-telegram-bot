@@ -22,9 +22,7 @@ async def change(data: ChangeObj, db: db_dependency):
     result = await db.execute(query)
     users = result.scalars().all()
 
-    message = (f"Місцеве світло {'Є' if data.model_dump()['grid'] else 'Нема'}, \n"
-               f"Інвертор {'Працює' if data.model_dump()['invertor'] else 'Не працює'}, \n"
-               f"Світло у домі {'Є' if data.model_dump()['home'] else 'Нема'}")
+    message = f"Світло {'Нема' if data.model_dump()['home'] else 'Є'}"
     for user in users:
         await send_message(chat_id=user.chat_id, text=str(message))
 
