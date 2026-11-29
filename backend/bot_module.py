@@ -1,8 +1,8 @@
 from telegram import Update
 from telegram.ext import ApplicationBuilder, CommandHandler, ContextTypes
-from telegram_bot.config import get_settings
-from telegram_bot.models import User
-from telegram_bot.database import SessionLocal
+from backend.config import get_settings
+from backend.models import User
+from backend.database import SessionLocal
 
 _bot = None
 

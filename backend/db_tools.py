@@ -1,7 +1,7 @@
 from typing import Annotated
 from sqlalchemy.ext.asyncio import AsyncSession
 from fastapi import Depends
-from telegram_bot.database import SessionLocal
+from backend.database import SessionLocal
 
 
 async def get_db():

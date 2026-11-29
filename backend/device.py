@@ -1,9 +1,9 @@
 from fastapi import APIRouter, status
 from pydantic import BaseModel
-from telegram_bot.bot_module import send_message
-from telegram_bot.models import User
+from backend.bot_module import send_message
+from backend.models import User
 from sqlalchemy.future import select
-from telegram_bot.db_tools import db_dependency
+from backend.db_tools import db_dependency
 
 device_router = APIRouter(
     prefix='/device',
