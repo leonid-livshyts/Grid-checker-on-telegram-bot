@@ -6,12 +6,7 @@ def connect(wifi_name, wifi_password):
     wifi.active(True)
     wifi.connect(wifi_name, wifi_password)
     
-    for _ in range(20):
-        if wifi.isconnected():
-            return True
-        else:
-            sleep(1)
+    while not wifi.isconnected():
+        sleep(1)
         
-    else:
-        print("6")
-        return False
+    return True

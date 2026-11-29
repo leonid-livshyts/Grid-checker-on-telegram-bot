@@ -1,6 +1,12 @@
 {
+    "server_here": True,
+    "bot": {
+        "token": "your_token",
+        "password": "your_password",
+        "internal_db_file": "users"
+    },
     "server": {
-        "url": "http://192.168.0.158",
+        "url": "your_url",
         "port": 5000,
         "address": "/device"
     },
