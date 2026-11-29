@@ -1,9 +1,9 @@
 from fastapi import APIRouter, status
 from pydantic import BaseModel
-from backend.bot_module import send_message
-from backend.models import User
+from bot_module import send_message
+from models import User
 from sqlalchemy.future import select
-from backend.db_tools import db_dependency
+from db_tools import db_dependency
 
 device_router = APIRouter(
     prefix='/device',

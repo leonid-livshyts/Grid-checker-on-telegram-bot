@@ -1,11 +1,11 @@
 from contextlib import asynccontextmanager
 from fastapi import FastAPI
-from backend.database import engine
-from backend.models import Base
-from backend.bot_module import start_telegram_bot, stop_telegram_bot
-from backend.device import device_router
+from database import engine
+from models import Base
+from bot_module import start_telegram_bot, stop_telegram_bot
+from device import device_router
 from uvicorn import run
-from backend.config import get_settings
+from config import get_settings
 
 settings = get_settings()
 
